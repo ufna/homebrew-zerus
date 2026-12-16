@@ -1,13 +1,16 @@
 cask "zerus@dev" do
-  version "0.49.1-dev.5868"
-  sha256 "07d5f9dca2169a27d13a116cef6fe2c99efd9807b202d0af95b1adbe563118b7"
+  version "0.49.1-dev.5884"
+  sha256 "cdabdfda3cc15f9f065adca07fb2e0f26f738e5444e05c7f6ab449b2f3188b74"
 
-  url "https://zerus.dev/downloads/dev-desktop-49905456667/zerus-#{version}-macos-arm64.zip"
+  url "https://zerus.dev/downloads/dev-desktop-49921949662/zerus-#{version}-macos-arm64.zip"
   name "Zerus Dev"
   desc "Verified main build of the ADE for working with a fleet of AI coding agents"
   homepage "https://zerus.dev/"
 
-  conflicts_with cask: ["zerus", "zerus@nightly"]
+  conflicts_with cask: [
+    "zerus",
+    "zerus@nightly",
+  ]
   depends_on arch: :arm64
   depends_on formula: "tmux"
   depends_on macos: :sonoma
