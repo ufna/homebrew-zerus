@@ -1,6 +1,6 @@
 cask "zerus" do
-  version "0.50.0"
-  sha256 "2628627490b8e2829928e94bda88e7b83032d9db86aaed0d3ba8460ccde96931"
+  version "0.51.0"
+  sha256 "8f21e2c1733db1bedc292bb875e9fedc728aa9dc8376405794ecc121ea0e2637"
 
   url "https://github.com/ufna/zerus/releases/download/v#{version}/zerus-#{version}-macos-arm64.zip"
   name "Zerus"
