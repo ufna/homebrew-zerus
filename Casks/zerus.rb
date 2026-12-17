@@ -1,13 +1,16 @@
 cask "zerus" do
-  version "0.49.0"
-  sha256 "23b1f6d8f832529b77cbe294910936c9d0afe7e08a13e602da2944c945c398f0"
+  version "0.50.0"
+  sha256 "2628627490b8e2829928e94bda88e7b83032d9db86aaed0d3ba8460ccde96931"
 
   url "https://github.com/ufna/zerus/releases/download/v#{version}/zerus-#{version}-macos-arm64.zip"
   name "Zerus"
   desc "ADE for working with a fleet of AI coding agents"
   homepage "https://zerus.dev/"
 
-  conflicts_with cask: ["zerus@nightly", "zerus@dev"]
+  conflicts_with cask: [
+    "zerus@dev",
+    "zerus@nightly",
+  ]
   depends_on arch: :arm64
   depends_on formula: "tmux"
   depends_on macos: :sonoma
