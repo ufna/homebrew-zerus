@@ -1,8 +1,8 @@
 cask "zerus@dev" do
-  version "0.51.1-dev.6280"
-  sha256 "842ffb7b865bc26dc4354549eae43bb3b0b5ee2463d7145d6a4a3317805c88f5"
+  version "0.51.1-dev.6282"
+  sha256 "6ffe568682880d8a02863605c59a3458f73b76a6a5265d08dd17b7be9038bda3"
 
-  url "https://zerus.dev/downloads/dev-desktop-51833612412/zerus-#{version}-macos-arm64.zip"
+  url "https://zerus.dev/downloads/dev-desktop-51834789284/zerus-#{version}-macos-arm64.zip"
   name "Zerus Dev"
   desc "Verified main build of the ADE for working with a fleet of AI coding agents"
   homepage "https://zerus.dev/"
