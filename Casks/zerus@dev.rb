@@ -1,8 +1,8 @@
 cask "zerus@dev" do
-  version "0.51.1-dev.6497"
-  sha256 "3af20be5791d3c93afd65ad8c17fd25091e1e92fef733e47142af409f7712bff"
+  version "0.51.1-dev.6501"
+  sha256 "f120f6369b54a04fdf5665f23fd03f1b3ac5bf0356207e5b54870ea04fad3c7f"
 
-  url "https://zerus.dev/downloads/dev-desktop-52139169173/zerus-#{version}-macos-arm64.zip"
+  url "https://zerus.dev/downloads/dev-desktop-52142375199/zerus-#{version}-macos-arm64.zip"
   name "Zerus Dev"
   desc "Verified main build of the ADE for working with a fleet of AI coding agents"
   homepage "https://zerus.dev/"
@@ -20,9 +20,10 @@ cask "zerus@dev" do
   binary "#{appdir}/Zerus.app/Contents/Resources/bin/zerus-setup"
 
   caveats <<~EOS
-    Run this once as your user, without sudo:
-      zerus-setup
-    It creates ~/.local/bin/hgs for SSH and the Keychain session bridge.
+    On first install, run zerus-setup without sudo before opening Zerus.
+    It registers the desktop service, SSH command and Keychain bridge.
+    For normal upgrades, quit and reopen Zerus. Skip setup and removal.
+    If sessions are paused, choose Settings > Background service > Resume background work.
     Optional: zerus-setup --autostart --workers
     Before uninstalling: zerus-setup --remove
     This channel follows verified main builds. To switch to nightly:
